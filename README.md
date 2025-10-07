@@ -1,5 +1,9 @@
-## Magpie PHP Developer Challenge
+# Magpie PHP Developer Challenge
 
+## How to run
+```bash
+composer install
+php src/Scrape.php
 Your task is to gather data about the products listed on https://www.magpiehq.com/developer-challenge/smartphones
 
 The final output of your script should be an array of objects similar to the example below:
